@@ -1,0 +1,385 @@
+en	zh	note	chapter
+abstraction penalty	抽象惩罚	使用高层设施相对于直接使用底层设施所付出的性能成本	1
+client/server application	客户端/服务器应用	按客户端与服务器两种角色划分的应用	1
+concurrency	并发	多个活动在同一时间段内推进	1
+context switch	上下文切换	保存当前任务状态并装入另一任务状态	1
+core	核心	处理器内独立的执行单元	1
+embarrassingly parallel	易并行	可轻松拆成大量互相独立部分并行执行的算法	1
+hardware concurrency	硬件并发	硬件能真正同时运行的任务数	1
+hardware thread	硬件线程	硬件可同时维持的执行流	1
+high-performance computing	高性能计算	以尽可能高的计算性能为目标的计算领域	1
+interprocess communication	进程间通信	进程之间通过信号、套接字、文件、管道等交换数据	1
+multicore processor	多核处理器	在单个芯片上集成多个核心的处理器	1
+multithreading	多线程	在单个进程内使用多个线程	1
+native_handle	native_handle	返回平台底层句柄、以便直接调用平台 API 的成员函数	1
+parallelism	并行	多个活动在同一时刻真正同时执行	1
+process	进程	拥有独立地址空间的运行实例	1
+processor	处理器	执行指令的硬件单元	1
+separation of concerns	关注点分离	按职责把程序拆成独立部分	1
+task switching	任务切换	单核上通过快速切换任务制造并发假象	1
+thread	线程	程序执行的最小调度单元	1
+thread-aware memory model	线程感知内存模型	把多线程执行考虑在内的内存模型	1
+callable object	可调用对象	可用函数调用语法调用的对象	2
+constructor	构造函数	对象创建时自动调用的成员函数	2
+daemon thread	守护线程	在后台长期运行、无需显式等待的分离线程	2
+dangling pointer	悬空指针	指向已被销毁对象的指针	2
+dangling reference	悬空引用	指向已被销毁对象的引用	2
+deleted function	删除函数	用 =delete 声明、禁止调用的函数	2
+destructor	析构函数	对象销毁时自动调用的成员函数	2
+detach	分离（detach）	让线程独立运行，不再等待	2
+exception	异常	用 throw 抛出的错误对象	2
+fire and forget	即发即忘	发起后不再关心其完成情况的任务	2
+forward iterator	前向迭代器	可多次遍历同一范围的多遍迭代器	2
+function object	函数对象	重载了函数调用运算符的对象	2
+input iterator	输入迭代器	只保证单遍遍历的迭代器	2
+join	汇合（join）	等待线程结束	2
+joinable	可汇合	std::thread 对象是否仍关联一个执行线程	2
+lambda expression	lambda 表达式	就地定义匿名函数对象的语法	2
+lifetime	生存期	对象从构造到析构的时间	2
+member function pointer	成员函数指针	指向类成员函数的指针，可作为线程函数传入	2
+most vexing parse	最令人烦恼的解析	把对象定义误解析为函数声明的 C++ 语法歧义	2
+move aware	能感知移动	容器可安全存放仅可移动对象的性质	2
+RAII	RAII	资源获取即初始化，用对象生存期管理资源	2
+scope	作用域	名字或对象可见的代码范围	2
+thread identifier	线程标识符	std::thread::id 类型的线程唯一标识	2
+thread-local storage	线程局部存储	每个线程各自持有一份的存储机制	2
+total order	全序	任意两个不同值都能比较出先后的顺序	2
+uniform initialization	统一初始化	C++11 用花括号初始化对象的新语法	2
+yield	让出	提示调度器把处理器让给其他线程	2
+assignable	可赋值	类型的对象可以用同类型值重新赋值	3
+coarse-grained	粗粒度	保护范围大、并发度低	3
+contention	争用	多个线程同时竞争同一资源	3
+critical section	临界区	必须互斥执行的代码段	3
+deadlock	死锁	线程互相等待对方持有的资源而永久阻塞	3
+double-checked locking	双重检查锁定	在锁内外各检查一次指针的延迟初始化模式，存在数据竞争	3
+empty_stack	empty_stack	线程安全栈在为空时抛出的异常类型	3
+fine-grained	细粒度	保护范围小、并发度高	3
+gateway class	网关类	封装锁并在成员函数中提供受保护数据访问的类	3
+granularity	粒度	锁或任务划分的粗细程度	3
+hand-over-hand locking	手递手加锁	遍历链表时先锁下一个节点再释放当前节点的加锁方式	3
+hierarchical mutex	层次互斥量	用层次编号约束加锁顺序的互斥量	3
+interface	接口	类或函数对外暴露的契约	3
+invariant	不变式	在操作前后都应成立的条件	3
+lazy initialization	延迟初始化	只在首次真正需要时才创建资源	3
+livelock	活锁	线程不断重试却无法取得进展	3
+lock	锁	用于保护共享数据的同步机制	3
+lock contention	锁争用	多个线程同时想获得同一把锁	3
+lock guard	锁守卫	作用域内自动加锁解锁的 RAII 包装	3
+lock ordering	锁顺序	按固定顺序加锁以避免死锁	3
+mutex	互斥量	提供互斥锁定的同步原语	3
+mutual exclusion	互斥	同一时刻只允许一个线程进入临界区	3
+priority inversion	优先级反转	低优先级线程持锁导致高优先级线程等待	3
+race condition	竞争条件	结果依赖操作交错顺序的情形	3
+reader-writer lock	读写锁	允许多个读者或一个写者同时进入	3
+reader-writer mutex	读写互斥量	允许多个读者共享或一个写者独占的互斥量	3
+recursive mutex	递归互斥量	同一线程可重复加锁的互斥量	3
+reentrant	可重入	函数可被同一线程重复进入	3
+scoped locking	作用域加锁	用 RAII 对象在作用域结束时自动解锁	3
+shared data	共享数据	多个线程可同时访问的数据	3
+software transactional memory	软件事务内存（STM）	把一组读写作为事务提交，冲突则重试	3
+starvation	饥饿	线程长期得不到所需资源	3
+thread safety	线程安全	多线程并发使用时行为正确的性质	3
+timed mutex	定时互斥量	支持带超时加锁的互斥量	3
+transaction	事务	一组要么全部生效、要么全部回退的操作	3
+try_lock	try_lock	尝试加锁，失败时立即返回	3
+type trait	类型特征	在编译期查询类型性质的标准库模板	3
+Actor model	Actor 模型	系统中若干独立 actor 通过互发消息协作的模型	4
+associated state	关联状态	future 与 promise 或打包任务共享的结果存放处	4
+async	异步	发起操作后不等其完成就继续执行	4
+broken promise	承诺被打破	销毁 promise 或打包任务而未提供值，future 收到 future_error	4
+channel	通道	消息传递中的队列抽象	4
+clock	时钟	提供时间点与时长的时间源	4
+Communicating Sequential Processes	通信顺序进程	CSP，线程之间只通过消息通道通信的并发模型	4
+condition variable	条件变量	等待某个条件成立的同步原语	4
+continuation	延续	某个操作完成后要执行的后续工作	4
+deferred	延迟	std::launch::deferred，等到 wait() 或 get() 时才执行任务	4
+duration	时长	两个时间点之间的间隔	4
+epoch	纪元	时钟计时的起点	4
+exception propagation	异常传播	把异常从工作线程传到等待方	4
+functional programming	函数式编程	函数结果只依赖参数、不依赖外部状态的编程风格	4
+future	future（期值）	代表尚未就绪的异步结果	4
+GUI thread	GUI 线程	负责更新用户界面的线程	4
+launch policy	启动策略	std::async 的 std::launch 参数，决定新线程执行还是延迟执行	4
+message passing	消息传递	线程间通过收发消息通信	4
+message queue	消息队列	线程之间传递消息的队列	4
+notify	通知	唤醒等待条件变量的线程	4
+one-off event	一次性事件	只发生一次、发生后不能重置的事件	4
+oversleeping	过度休眠	休眠时间长于事件实际需要，从而引入延迟	4
+packaged_task	打包任务	把可调用对象包装成可异步执行的任务	4
+partition	划分	按谓词把序列分成两组的操作	4
+pivot element	基准元素	快速排序中用于划分序列的元素	4
+polling	轮询	反复检查状态而不是等待通知	4
+predicate	谓词	返回布尔值的判断函数	4
+promise	promise（承诺）	异步结果的写入端	4
+pure function	纯函数	不修改外部状态、结果只取决于参数的函数	4
+shared future	共享 future	可有多个对象引用同一异步结果的 future，对应 std::shared_future<>	4
+shared state	共享状态	future 与 promise 之间共享的结果状态	4
+side effect	副作用	函数调用对外部状态产生的影响	4
+sleep	休眠	让线程暂停指定时间	4
+spurious wakeup	虚假唤醒	条件变量在条件未满足时也可能返回	4
+steady clock	稳定时钟	单调递增、不受系统时间调整影响的时钟	4
+synchronization	同步	协调线程执行顺序与数据可见性的机制	4
+system clock	系统时钟	表示墙上时间的时钟	4
+tick period	滴答周期	时钟每滴答一次所代表的时长	4
+time point	时间点	相对于某个时钟纪元的时间位置	4
+timeout	超时	等待超过时限后返回	4
+truncation	截断	时长转换时丢弃不足一个单位的部分	4
+unique future	唯一 future	只能由一个对象引用的 future，对应 std::future<>	4
+acquire	获取	一种内存序，保证后续读写不早于该操作	5
+acquire-release ordering	获取-释放顺序	成对提供获取与释放语义的内存序模型	5
+atomic flag	原子标志	最简单的原子布尔类型	5
+atomic operation	原子操作	不可分割、不会被观察到中间状态的操作	5
+atomic type	原子类型	支持原子操作的类型	5
+bit field	位域	结构体中按位分配的相邻成员，可与相邻位域共处同一内存位置	5
+bitwise equality comparable	可按位比较相等	可用 memcmp 比较两个对象的表示形式是否相同	5
+carries-a-dependency-to	携带依赖到	同一线程内一个操作的结果被用作另一操作操作数的依赖关系	5
+compare-and-swap	比较并交换（CAS）	原子地比较旧值并条件写入新值	5
+compare/exchange	比较/交换	原子地比较当前值与期望值，相等时条件写入新值	5
+compare_exchange	compare_exchange	C++ 原子类型的比较交换操作	5
+data dependency	数据依赖	一个操作的结果被另一操作使用的关系	5
+data race	数据竞争	多个线程无同步地访问同一内存位置且至少一个写	5
+dependency-ordered-before	依赖排序先于	memory_order_consume 引入的跨线程顺序关系	5
+double-word-compare-and-swap	双字比较并交换（DWCAS）	对两倍机器字大小的对象执行原子比较交换的指令	5
+exchange-and-add	交换并加	fetch_add 的别名，原子地取回旧值并加上增量	5
+fence	栅栏	强制内存操作顺序的屏障	5
+fetch_add	fetch_add	原子地读旧值并加上增量	5
+global order	全局顺序	所有线程共享的单一操作顺序	5
+happens-before	先行发生	描述操作可见性与顺序的关系	5
+inter-thread happens-before	线程间先行发生	跨线程成立的先行发生关系	5
+load-acquire	载入-获取	具有获取语义的原子载入	5
+memory barrier	内存屏障	限制指令重排的硬件或编译器机制	5
+memory location	内存位置	标量对象或相邻位域组成的存储单元	5
+memory model	内存模型	规定对象、内存位置与线程如何交互的规则	5
+memory order	内存序	原子操作附带的对可见性与重排的约束	5
+modification order	修改顺序	对同一原子对象的全部修改构成的全序	5
+nonsequenced	无顺序	同一语句内多个操作之间不存在顺序关系	5
+primary template	主模板	类模板的通用定义，区别于各个特化	5
+problematic race condition	问题型竞争条件	非原子操作交错导致结果不可预期、但尚未构成数据竞争的竞争条件	5
+read-modify-write	读-改-写	原子地读取、修改并写回同一内存位置的操作	5
+relaxed	宽松	只保证原子性、不保证顺序的内存序	5
+relaxed ordering	宽松顺序	只保证原子性与修改顺序的内存序模型	5
+release	释放	一种内存序，保证之前的读写不晚于该操作	5
+release sequence	释放序列	由存储及后续读-改-写操作构成、可传递同步的链	5
+sequenced-before	顺序先于	同一线程内语句之间的先后关系	5
+sequential consistency	顺序一致性	所有线程看到同一全局操作顺序	5
+sequentially consistent ordering	顺序一致性顺序	所有线程看到同一全局操作顺序的内存序模型	5
+speculative execution	推测执行	处理器或编译器提前执行结果尚未确定的操作	5
+spinlock mutex	自旋锁互斥量	在加锁循环中忙等而非睡眠的互斥量	5
+spurious failure	虚假失败	比较交换因时序而非值不等导致的失败	5
+static storage duration	静态存储期	对象生存期贯穿整个程序运行的存储期	5
+store-release	存储-释放	具有释放语义的原子存储	5
+subobject	子对象	对象内部的成员对象或基类对象	5
+synchronizes-with	同步于	一种跨线程的先后关系	5
+trivial copy-assignment operator	平凡的拷贝赋值运算符	编译器隐式生成、无用户代码可执行的拷贝赋值运算符	5
+undefined behavior	未定义行为	标准不作要求、程序结果不可预测的行为	5
+user-defined type	用户定义类型	由用户声明的类或结构体类型	5
+associative container	关联容器	按键组织元素的标准容器（map、multimap 等）	6
+binary tree	二叉树	每个节点至多有两个子节点的树形结构	6
+bounded queue	有界队列	创建时固定最大长度、队满时压入失败或阻塞的队列	6
+bucket	桶	哈希表中存放属于同一哈希值的元素的位置	6
+concurrent data structure	并发数据结构	可被多个线程安全并发访问的数据结构	6
+container adaptor	容器适配器	在底层容器之上提供特定接口的包装（stack、queue）	6
+dictionary	字典	查找表的同义叫法	6
+dummy node	哑节点	不存数据、仅用于分隔首尾访问的占位节点	6
+hash function	哈希函数	把键映射为桶索引的函数	6
+hash map	哈希映射	基于哈希表的键值映射，即 std::unordered_map	6
+hash table	哈希表	按哈希函数把元素分配到各个桶的容器	6
+iterator	迭代器	遍历容器元素并持有内部位置的句柄	6
+key type	键类型	查找表中用作索引的类型	6
+lock-based	基于锁的	用互斥量保护共享数据的实现方式	6
+lookup table	查找表	按键查询关联值的数据结构	6
+mapped type	映射类型	查找表中与键关联的值的类型	6
+red-black tree	红黑树	带颜色约束、能保持平衡的二叉查找树	6
+serialization	串行化	用锁让线程轮流访问受保护的数据，而非并发访问	6
+singly linked list	单向链表	每个节点只有一个后继指针的链表	6
+snapshot	快照	某一时刻容器内容的一份一致副本	6
+sorted array	有序数组	按键有序排列元素的一维存储结构	6
+thread-safe	线程安全的	多线程并发访问时行为正确的性质	6
+unbounded queue	无界队列	长度不受限制、只要有内存就能继续压入的队列	6
+unordered container	无序容器	基于哈希表实现、不保证元素顺序的关联容器	6
+ABA counter	ABA 计数器	与指针一同参与比较、用于检测 ABA 的计数器	7
+ABA problem	ABA 问题	值由 A 变 B 再变回 A 导致比较交换误判	7
+atomic compare/exchange	原子的比较/交换	以原子方式比较当前值并条件写入新值的操作	7
+blocking call	阻塞调用	会挂起线程、直到另一线程执行相应动作才返回的库调用	7
+blocking data structure	阻塞数据结构	用互斥量、条件变量或 future 同步数据的数据结构	7
+bounded	有界	步数或时间存在固定上限	7
+busy wait	忙等待	循环检查条件而不阻塞线程的等待方式	7
+external count	外部计数	与节点指针绑在一起、每次读取指针时递增的计数	7
+external counter	外部计数器	指向节点并自带外部计数的指针副本	7
+free list	空闲链表	回收并复用已释放节点的链表	7
+garbage collector	垃圾收集器	自动回收不再被访问的对象的运行时设施	7
+hazard pointer	风险指针	无锁数据结构中安全回收内存的技术	7
+helping	帮忙	等待中的线程替停滞线程完成其未完成步骤的技术	7
+internal count	内部计数	存放在节点内部、记录指向该节点引用数的计数	7
+lock-free	无锁	至少有一个线程总能取得进展的非阻塞性质	7
+lock-free data structure	无锁数据结构	不使用锁即可让多个线程并发安全访问的数据结构	7
+lock-free queue	无锁队列	基于原子操作实现的并发队列	7
+lock-free stack	无锁栈	基于原子操作实现的并发栈	7
+memory allocator	内存分配器	负责分配与释放堆内存的设施	7
+memory reclamation	内存回收	判断节点何时可被安全释放并回收其内存的技术	7
+nonblocking	非阻塞	不因等待锁而阻塞线程	7
+obstruction-free	无障碍	孤立执行时能在有限步内完成	7
+quiescent point	静默点	没有线程正处于 pop() 等操作中的时刻	7
+reference counting	引用计数	通过计数判断对象是否仍被使用	7
+single-producer, single-consumer	单生产者单消费者	只有一个线程压入、一个线程弹出的队列模型	7
+spin lock	自旋锁	在循环中反复尝试获取而不睡眠的锁	7
+split reference count	拆分引用计数	每个节点同时维护内部计数与外部计数的回收方案	7
+wait-free	无等待	每个线程都能在有限步内完成	7
+Amdahl's law	阿姆达尔定律	描述可并行部分对加速比的限制	8
+cache line	缓存行	缓存与内存之间传输数据的基本单位	8
+cache ping-pong	缓存乒乓	缓存行在核心之间反复失效与传递	8
+data contention	数据争用	多个线程竞争同一数据导致的性能下降	8
+data parallelism	数据并行	把同一操作应用到数据的不同部分	8
+divide and conquer	分而治之	把问题递归拆成子问题求解	8
+exception safety	异常安全	异常发生时仍保持对象有效性的性质	8
+false sharing	伪共享	不同线程修改同一缓存行中的不同变量	8
+fork-join	分叉-汇合	把任务拆分后汇合结果的结构	8
+latency	延迟	从请求到得到结果的时间	8
+NUMA	非统一内存访问（NUMA）	访问不同节点内存代价不同的体系结构	8
+oversubscription	超额订阅	可运行线程数超过硬件线程数	8
+parallel algorithm	并行算法	把工作分给多个线程执行的算法	8
+pipeline	流水线	把处理过程分成阶段并行推进	8
+recursive	递归	函数或过程调用自身	8
+responsiveness	响应性	系统对输入作出反应的速度	8
+scalability	可伸缩性	增加资源时性能提升的能力	8
+task parallelism	任务并行	把不同任务分给不同线程	8
+thread affinity	线程亲和性	线程倾向于在特定处理器上运行	8
+throughput	吞吐量	单位时间内完成的工作量	8
+background thread	后台线程	在后台长期运行、通常不与用户直接交互的线程	9
+car pool	公用车辆	线程池比喻中供全体员工共用的有限车辆	9
+custom lock	自定义锁	同时锁住内部互斥量与外部锁对象、供 std::condition_variable_any 使用的锁类型	9
+interrupt	中断	请求线程提前结束当前等待或工作	9
+interrupt flag	中断标志	记录某线程是否已被请求中断的每线程标志	9
+interruptible thread	可中断线程	支持由其他线程请求中断的线程封装类	9
+interruption point	中断点	线程中可安全被中断、会检查中断标志的位置	9
+queue of pending work	待办工作队列	线程池中存放尚未执行任务的队列	9
+quicksort	快速排序	按基准元素递归划分并排序的算法	9
+task queue	任务队列	存放待执行任务的队列	9
+thread pool	线程池	复用一组工作线程执行任务的设施	9
+thread-local work queue	线程局部工作队列	每个工作线程各自持有、仅由该线程访问的待办任务队列	9
+type erasure	类型擦除	用基类指针隐藏具体类型、只保留统一调用接口的包装技术	9
+work queue	工作队列	存放待执行任务的队列，线程池的核心数据结构	9
+work stealing	工作窃取	空闲线程从其他线程的任务队列取任务	9
+work-stealing queue	工作窃取队列	所有者线程在一端压入弹出、其他线程从另一端窃取的队列	9
+worker thread	工作线程	线程池中反复从队列取任务并执行的线程	9
+aggregate	聚合体	没有用户提供构造函数、可用花括号按成员顺序初始化的类	A
+aggregate initializer	聚合初始化器	用花括号按成员顺序初始化聚合体的写法	A
+capture	捕获	lambda 表达式把外层局部变量纳入自身的方式	A
+constant expression	常量表达式	可在编译期求值的表达式	A
+constexpr	constexpr	可在编译期求值的常量表达式函数或对象	A
+constexpr constructor	constexpr 构造函数	可在常量表达式中使用的构造函数	A
+copy assignment operator	拷贝赋值运算符	在同类型对象之间复制内容的赋值运算符	A
+copy constructor	拷贝构造函数	以同类型对象为参数、复制其内容的构造函数	A
+defaulted function	默认函数	用 =default 声明、由编译器生成实现的函数	A
+delegating constructor	委托构造函数	把构造工作委托给同类的另一个构造函数	A
+dynamic initialization	动态初始化	需要在运行期执行代码才能完成的初始化	A
+function template	函数模板	参数化类型的函数定义	A
+indeterminate value	不确定值	未初始化对象可能持有的任意值	A
+lambda introducer	lambda 引导符	lambda 表达式开头用方括号引入捕获列表的部分	A
+literal type	字面量类型	可用在常量表达式中的类型，需满足一组构造与析构上的条件	A
+lvalue	左值	可出现在赋值表达式左边、具有确定存储位置的表达式	A
+lvalue reference	左值引用	用单个 & 声明、只能绑定到左值的引用	A
+move assignment operator	移动赋值运算符	以同类型右值引用为参数、转移资源所有权的赋值运算符	A
+move constructor	移动构造函数	以同类型右值引用为参数、转移资源所有权的构造函数	A
+move semantics	移动语义	转移资源所有权而非拷贝的语义	A
+move-only	仅可移动	只能移动构造或移动赋值、不能复制的类型	A
+narrowing	窄化	转换为更窄类型时可能丢失信息的隐式转换	A
+non-type template parameter	非类型模板参数	以值而非类型作为模板实参的模板参数	A
+overload resolution	重载决议	编译器从一组重载中挑选最合适函数的过程	A
+pack expansion	包展开	用省略号把参数包展开为列表的写法	A
+parameter pack	参数包	可变参数模板中代表零个或多个参数的包	A
+partial specialization	偏特化	只特化部分模板参数的模板特化	A
+perfect forwarding	完美转发	保持实参值类别的转发	A
+rvalue	右值	只能出现在赋值表达式右边、通常是字面量或临时对象的表达式	A
+rvalue reference	右值引用	用 && 声明的、可绑定临时对象的引用	A
+static assertion	静态断言	在编译期检查条件是否成立的断言	A
+static initialization	静态初始化	任何代码运行之前完成的初始化	A
+statically typed	静态类型	变量类型在编译期即已确定的语言性质	A
+strongly typed enumeration	强类型枚举	用 enum class 声明、不会隐式转换为整数的枚举	A
+template alias	模板别名	用 using 为模板起的别名	A
+template argument deduction	模板实参推导	根据调用实参推断模板参数类型的规则	A
+thread storage duration	线程存储期	对象生存期与某个线程绑定的存储期	A
+thread-local	线程局部	每个线程各有一份的存储	A
+translation unit	翻译单元	预处理后的一个源文件连同其包含的头文件	A
+trivial	平凡的	编译器可隐式生成、行为等价于逐位复制的性质	A
+variadic template	可变参数模板	接受任意数量模板参数的模板	A
+zero-initialized	零初始化	在进一步初始化之前把对象的所有位清零	A
+concurrency-aware memory model	并发感知内存模型	把多线程访问考虑在内、规定原子操作与可见性的内存模型	B
+message-passing concurrency	消息传递并发	线程或进程之间只通过收发消息协作的并发形式	B
+monitor	监视器	以对象内置的等待/通知机制（如 Java 的 wait()/notify()）实现谓词等待的同步构造	B
+thread interruption	线程中断	请求另一线程提前结束其等待或工作的机制	B
+thread-safe container	线程安全容器	可被多个线程安全并发使用的容器	B
+volatile variable	volatile 变量	用 volatile 修饰、每次访问都读写内存的变量，Java 中用于跨线程可见性	B
+ATM	自动取款机（ATM）	附录 C 示例中建模的自助取款设备，由 ATM、银行、用户界面三个状态机协作实现	C
+close_queue	close_queue	要求接收端结束等待的特殊消息类型，dispatcher 收到后抛出同名异常	C
+dispatcher	分发器	持有消息队列、按消息类型选择处理函数并在析构时开始等待分发的对象；类名保留 dispatcher	C
+driving code	驱动代码	创建三个状态机线程并从标准输入投递按键消息、最后关闭各线程的主程序代码	C
+handler function	处理函数	消息分发时按消息类型匹配后调用的函数或可调用对象	C
+message-passing framework	消息传递框架	附录 C 的示例框架：用消息队列在线程之间投递任意类型的消息并按类型分发给处理函数	C
+state machine	状态机	由状态与转移构成的行为模型	C
+wrapper class	包装类	把具体消息类型包装成 message_base 派生对象的模板类 wrapped_message<>	C
+as-if	如同	标准中说明等价行为时的惯用语，后接一段等价写法	D
+associated asynchronous result	关联异步结果	某个 future、promise 或打包任务实例所关联的那个异步结果	D
+asynchronous result	异步结果	由 future 等待、由 promise 或打包任务设置的那个结果	D
+BasicLockable	BasicLockable 要求	标准库具名要求：只需提供 lock() 与 unlock()	D
+bitwise comparison	按位比较	逐位比较两个对象的表示形式是否相同	D
+bitwise-and	按位与	逐位进行 AND 运算	D
+bitwise-or	按位或	逐位进行 OR 运算	D
+bitwise-xor	按位异或	逐位进行 XOR 运算	D
+built-in type	内置类型	语言内建的基本类型	D
+class definition	类定义	参考条目中列出类体声明的清单标题	D
+clear	清除	原子标志被清零的状态	D
+compound assignment operator	复合赋值运算符	先运算再赋值的运算符，如 +=、-=、&=	D
+consume operation	消费操作	带有 memory_order_consume 语义的载入操作	D
+conversion constructor	转换构造函数	可由单个实参隐式调用的构造函数	D
+conversion operator	转换运算符	把对象隐式转换为另一类型的成员运算符	D
+CopyAssignable	可拷贝赋值	标准库具名要求：可用同类型左值重新赋值	D
+CopyConstructible	可拷贝构造	标准库具名要求：可由同类型左值构造新对象	D
+default-initialized	默认初始化	未显式给出初值时执行的初始化	D
+deferred function	延迟函数	存放在关联状态中、等到调用 wait() 或 get() 时才执行的函数	D
+deferred-lock constructor	延迟加锁构造函数	以 defer_lock_t 为参数、构造时不加锁的构造函数	D
+denominator	分母	分数表示中位于横线下方的数	D
+header contents	头文件内容	参考条目中列出头文件全部声明的清单标题	D
+integral type	整型	char、int、long 等整数类型	D
+lock count	锁定计数	递归互斥量被同一线程重复加锁的次数	D
+lock ownership wrapper	锁所有权包装	构造时加锁、析构时解锁的 RAII 包装类	D
+lock-adopting constructor	接管锁构造函数	以 adopt_lock_t 为参数、接管调用线程已持有之锁的构造函数	D
+lock-free property	无锁性质	一组操作是否总能不借助锁完成	D
+Lockable	Lockable 要求	标准库具名要求：提供 lock()、try_lock()、unlock()	D
+lockable object	可锁定对象	满足 Lockable 要求、可传给 std::lock() 与 std::try_lock() 的对象	D
+lowest terms	最简形式	分子与分母互质、不能再约分的分数形式	D
+member function	成员函数	类的成员，可通过对象调用	D
+memory-ordering constraint	内存顺序约束	对操作之间可见性与先后顺序的限制	D
+MoveAssignable	可移动赋值	标准库具名要求：可用同类型右值重新赋值	D
+MoveConstructible	可移动构造	标准库具名要求：可用同类型右值构造新对象	D
+native_handle_type	原生句柄类型	可与平台特定 API 配合使用的底层句柄类型	D
+nonmember function	非成员函数	与类成员函数对应、以自由函数形式提供的接口	D
+nonstatic storage duration	非静态存储期	不具有静态存储期的对象存储期	D
+numerator	分子	分数表示中位于横线上方的数	D
+overflow	溢出	算术结果超出类型可表示范围的情形	D
+pointer arithmetic	指针算术	按所指类型大小平移指针的运算规则	D
+postdecrement operator	后置自减运算符	x-- 形式的自减运算符	D
+postincrement operator	后置自增运算符	x++ 形式的自增运算符	D
+predecrement operator	前置自减运算符	--x 形式的自减运算符	D
+preincrement operator	前置自增运算符	++x 形式的自增运算符	D
+rational arithmetic	有理数算术	在编译期用分数形式进行的加、减、乘、除运算	D
+set	置位	原子标志被设置为“已置位”的状态	D
+singular value	独一值	不表示任何具体执行线程的特殊值，如默认构造的 thread::id 值	D
+stream insertion operator	流插入运算符	以 operator<< 把值写入输出流的运算符	D
+thread of execution	执行线程	std::thread 对象所管理的一条具体执行流	D
+TimedLockable	TimedLockable 要求	在 Lockable 之外还要求带时长与时间点的 try_lock_for()、try_lock_until()	D
+trivial default constructor	平凡的默认构造函数	编译器隐式生成、不执行实际工作的默认构造函数	D
+trivial destructor	平凡的析构函数	编译器隐式生成、不执行实际工作的析构函数	D
+try-to-lock constructor	尝试加锁构造函数	以 try_to_lock_t 为参数、构造时调用 try_lock() 的构造函数	D
+type alias	类型别名	用 typedef 或 using 引入的名字	D
+brute-force testing	暴力测试	反复运行代码以迫使罕见调度显现的测试方式，又称压力测试	10
+code review	代码审查	逐行细读代码、检查并发与非并发问题的过程	10
+combination simulation testing	组合仿真测试	记录各线程操作序列，并按内存模型规则重放所有允许组合以找出竞争与死锁	10
+concurrency-related bug	与并发相关的缺陷	由并发的使用直接引起的缺陷，而非普通的单线程缺陷	10
+dangling thread	悬空线程	未等待其结束、可能仍在使用已销毁数据的线程	10
+double-free	重复释放	同一块内存被释放两次，通常因两个线程处理了同一元素	10
+exhaustive combination testing	穷举式组合测试	遍历全部允许操作组合的测试方式，能保证发现设计范围内的问题	10
+stress testing	压力测试	通过大量重复与高并发负载施压以暴露缺陷的测试方式	10
+test harness	测试框架	驱动被测代码、提供输入并检查结果的测试基础设施	10
+testability	可测试性	代码能被有效测试的容易程度	10
+unwanted blocking	非预期的阻塞	线程因等待某样东西而无法推进，且此时阻塞并非期望的行为	10
