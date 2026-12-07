@@ -1,69 +1,86 @@
-# C++ 并发编程实战 · 中文译注
+# C++ 并发编程实战
 
-Anthony Williams《C++ Concurrency in Action》（Manning，2012，第一版）的逐章中文译注，使用 MkDocs + Material 构建为可在线阅读的静态站点。
+**C++ Concurrency in Action**
 
-- 正文 10 章 + 附录 A–D，共约 20 万字、20 幅插图。
-- 全书术语集中收录在附录的术语表页（构建后为 `/glossary/`），共 384 条。
-- 译文仅供学习交流，原书版权归原作者与出版方所有，请勿用于商业用途。
+中文译注 · Anthony Williams · Manning Publications, 2012 · 第一版
 
-## 内容
+[书库首页](https://juanniaoxx.github.io/CS-Books-Chinese/) · [开始阅读](https://juanniaoxx.github.io/C-Concurrency-in-Action-Chinese-Version/) · [完整目录](https://juanniaoxx.github.io/C-Concurrency-in-Action-Chinese-Version/contents/) · [术语表](https://juanniaoxx.github.io/C-Concurrency-in-Action-Chinese-Version/glossary/) · [GitHub 源码](https://github.com/juanniaoxx/C-Concurrency-in-Action-Chinese-Version)
 
-| 卷 | 章节 |
-|---|---|
-| 第一卷 并发基础 | 第 1 章 你好，C++ 并发世界；第 2 章 线程管理；第 3 章 线程间共享数据；第 4 章 同步并发操作 |
-| 第二卷 内存模型与数据结构 | 第 5 章 C++ 内存模型与原子类型操作；第 6 章 基于锁的并发数据结构设计；第 7 章 无锁并发数据结构设计 |
-| 第三卷 设计与实践 | 第 8 章 设计并发代码；第 9 章 高级线程管理；第 10 章 多线程应用的测试与调试 |
-| 附录 | 附录 A C++11 语言特性简要参考；附录 B 并发库简要比较；附录 C 消息传递框架与完整的 ATM 示例；附录 D C++ 线程库参考 |
+> 内存模型、同步原语、无锁结构与并发设计，C++11 多线程实战。
 
-## 本地构建
+## 导读
 
-需要 Python 3.10+。
+《C++ Concurrency in Action》第 1 版围绕 C++11 线程库与内存模型展开：线程管理、共享数据同步、原子操作与内存序、基于锁与无锁的数据结构、并发代码设计、线程池与测试调试。
 
-```bash
-python3 -m venv .venv
-.venv/bin/pip install -r requirements.txt
+它的示例不是玩具：从线程安全的队列、无锁栈到完整的 ATM 消息传递框架，逐步把「怎样写对」和「怎样写快」放到一起讨论。附录 A–D 还提供 C++11 特性速查、并发库比较与线程库 API 参考。
 
-# 生成章节页、目录、术语表与导航
-.venv/bin/python scripts/build_site.py
+**适合读者**：已掌握 C++、需要编写多线程或高并发程序的工程师；准备并发方向面试的读者。
 
-# 严格模式构建
-.venv/bin/mkdocs build --strict
+**阅读建议**
 
-# 本地预览（默认 http://127.0.0.1:8000/）
-.venv/bin/mkdocs serve
-```
+- 第 1–4 章是基础：线程管理、共享数据、同步操作。
+- 第 5–7 章进入内存模型、原子操作与锁/无锁数据结构。
+- 第 8–10 章讲并发代码设计、高级线程管理与测试调试；附录 A–D 当参考。
 
-构建产物在 `site/`。`docs/chapters/`、`docs/images/`、`docs/contents.md`、`docs/glossary.md` 都由 `scripts/build_site.py` 生成，不纳入版本库；首次构建前请先运行该脚本。
+## 内容概览
 
-## 目录结构
+正文 10 章 + 附录 A–D 全译。
 
-```text
-book.yml                 卷与章的注册表（唯一的项目配置）
-mkdocs.yml               站点配置（nav 由构建脚本写入标记区间）
-c1.md … c10.md           正文各章
-c11.md … c14.md          附录 A–D
-images/chNN/             插图
-data/glossary.tsv        全书术语表
-docs/
-  index.md               封面
-  about.md               关于本书
-  assets/                CSS、JS、字体、favicon
-overrides/               Material 主题覆写
-scripts/
-  build_site.py          生成章节页、目录、术语表、导航、封面统计
-  check_links.py         检查站内链接与锚点
-```
+| 卷 | 主题 | 范围 | 篇数 |
+| --- | --- | --- | --- |
+| 第一卷 | 并发基础 | 第 1–4 章 | 4 |
+| 第二卷 | 内存模型与数据结构 | 第 5–7 章 | 3 |
+| 第三卷 | 设计与实践 | 第 8–10 章 | 3 |
+| 附录 | 四篇附录 | 附录 A–D | 4 |
 
-## 发布到 GitHub Pages
+<details>
+<summary>展开完整章目（14 篇）</summary>
 
-1. 新建仓库并推送本项目。
-2. 修改 `book.yml` 与 `mkdocs.yml` 中的 `site_url`，以及 `book.yml` 的 `repo`。
-3. 在仓库 Settings → Pages 中把 Source 选为 **GitHub Actions**。
-4. 推送到 `main` 后，`.github/workflows/deploy.yml` 会自动运行 `scripts/build_site.py`、`mkdocs build --strict` 并发布 `site/`。
+**第一卷　并发基础**
 
-## 说明
+- 第 1 章　你好，C++ 并发世界
+- 第 2 章　线程管理
+- 第 3 章　线程间共享数据
+- 第 4 章　同步并发操作
 
-- 译文由 AI 辅助完成，经过按章分片翻译与术语统一；代码缩进、被 PDF 拆行的标识符已按上下文还原。建议对第 5 章内存模型、第 7 章无锁数据结构和附录 D 的 API 细节再做人工审校。
-- 原书 PDF 与中间抽取、草稿文件不在本仓库中。
-- 原书自身的少量代码笔误按原样保留，未擅自改动语义。
-- 附录 B 的六列对照表在窄屏上需要横向滚动。
+**第二卷　内存模型与数据结构**
+
+- 第 5 章　C++ 内存模型与原子类型操作
+- 第 6 章　基于锁的并发数据结构设计
+- 第 7 章　无锁并发数据结构设计
+
+**第三卷　设计与实践**
+
+- 第 8 章　设计并发代码
+- 第 9 章　高级线程管理
+- 第 10 章　多线程应用的测试与调试
+
+**附录　四篇附录**
+
+- 附录 A　C++11 语言特性简要参考
+- 附录 B　并发库简要比较
+- 附录 C　消息传递框架与完整的 ATM 示例
+- 附录 D　C++ 线程库参考
+
+</details>
+
+## 译本特色
+
+- 10 章正文 + 附录 A–D，附录含 C++11 特性速查、并发库比较与 ATM 完整示例。
+- 内存模型与原子操作的示例完整保留，便于对照标准。
+- 术语首次出现写作「中文（English）」，书末[术语表](https://juanniaoxx.github.io/C-Concurrency-in-Action-Chinese-Version/glossary/)收录 384 条。
+- 全文可检索，支持浅色/深色模式、字号调节与阅读进度；插图可点击放大；代码块可一键复制。
+
+## 书库导航
+
+同一书架上的全部书目：
+
+| 分类 | 书目 |
+| --- | --- |
+| 系统与底层 | [操作系统：三个简单部分](https://juanniaoxx.github.io/OSTEP_Chinese/) · [UNIX 环境高级编程](https://juanniaoxx.github.io/APUN-Chinese/) · [Linux/UNIX 系统编程接口](https://juanniaoxx.github.io/Linux-UNIX-/) |
+| C++ 语言与工程 | [C++ Primer 第 5 版](https://juanniaoxx.github.io/C-Primer_Chinese/) · [Effective C++ 双卷中文译注](https://juanniaoxx.github.io/Effective-morden-C-Chinese-Version/) · [C++ 模板：完整指南](https://juanniaoxx.github.io/Cpp_Templates-Chinese-Version/) · **C++ 并发编程实战** · [STL源码剖析](https://juanniaoxx.github.io/STL-/) |
+| 数据、网络与算法 | [数据库系统概念](https://juanniaoxx.github.io/CMU15445_Book/) · [数据密集型应用系统设计](https://juanniaoxx.github.io/DDIA-Chinese/) · [计算机网络：自顶向下方法](https://juanniaoxx.github.io/ComputerNetwork_Top_to_Down_Chinese/) · [破解编程面试：189 道编程题与解答](https://juanniaoxx.github.io/CTCI-Chinese-Version/) |
+
+## 版权说明
+
+本书译文仅供学习交流。原书版权归 Anthony Williams 与 Manning Publications, 2012 所有，请勿用于商业用途。
