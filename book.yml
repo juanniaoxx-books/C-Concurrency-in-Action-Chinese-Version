@@ -4,8 +4,8 @@ book:
   edition: 第一版
   authors: Anthony Williams
   publisher: Manning Publications, 2012
-  site_url: https://juanniaoxx.github.io/C-Concurrency-in-Action-Chinese-Version/
-  repo: https://github.com/juanniaoxx/C-Concurrency-in-Action-Chinese-Version
+  site_url: https://juanniaoxx-books.github.io/C-Concurrency-in-Action-Chinese-Version/
+  repo: https://github.com/juanniaoxx-books/C-Concurrency-in-Action-Chinese-Version
 volumes:
   - "no": 第一卷
     zh: 并发基础

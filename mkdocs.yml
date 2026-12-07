@@ -3,7 +3,7 @@
 # 章节页、目录、术语表由 scripts/build_site.py 生成；nav 会自动写入标记区间
 # ---------------------------------------------------------------------------
 site_name: C++ 并发编程实战
-site_url: https://juanniaoxx.github.io/C-Concurrency-in-Action-Chinese-Version/
+site_url: https://juanniaoxx-books.github.io/C-Concurrency-in-Action-Chinese-Version/
 site_description: C++ Concurrency in Action · 中文译注
 site_author: Anthony Williams
 copyright: 译文仅供学习交流 · 原书版权归原作者与出版方所有
@@ -97,7 +97,7 @@ nav:
 extra:
   generator: false
   homepage: .
-  repo: https://github.com/juanniaoxx/C-Concurrency-in-Action-Chinese-Version
+  repo: https://github.com/juanniaoxx-books/C-Concurrency-in-Action-Chinese-Version
   # BOOKNAV:START
   booknav:
     - text: 首页
