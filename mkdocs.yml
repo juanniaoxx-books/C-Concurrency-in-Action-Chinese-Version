@@ -32,6 +32,7 @@ theme:
         name: 切换到浅色模式
   features:
     - navigation.sections
+    - navigation.indexes
     - navigation.top
     - navigation.footer
     - navigation.tracking
@@ -81,14 +82,29 @@ nav:
       - 第 6 章　基于锁的并发数据结构设计: chapters/ch06.md
       - 第 7 章　无锁并发数据结构设计: chapters/ch07.md
   - 第三卷　设计与实践:
-      - 第 8 章　设计并发代码: chapters/ch08.md
+      - 第 8 章　设计并发代码:
+          - "章首与导读": chapters/ch08/index.md
+          - "8.1 在线程间划分工作的技术": chapters/ch08/81-在线程间划分工作的技术.md
+          - "8.2 影响并发代码性能的因素": chapters/ch08/82-影响并发代码性能的因素.md
+          - "8.3 为多线程性能设计数据结构": chapters/ch08/83-为多线程性能设计数据结构.md
+          - "8.4 为并发设计的其他考量": chapters/ch08/84-为并发设计的其他考量.md
+          - "8.5 实践中的并发代码设计": chapters/ch08/85-实践中的并发代码设计.md
+          - "8.6 小结": chapters/ch08/86-小结.md
       - 第 9 章　高级线程管理: chapters/ch09.md
       - 第 10 章　多线程应用的测试与调试: chapters/ch10.md
   - 附录　四篇附录:
       - 附录 A　C++11 语言特性简要参考: chapters/app-a.md
       - 附录 B　并发库简要比较: chapters/app-b.md
       - 附录 C　消息传递框架与完整的 ATM 示例: chapters/app-c.md
-      - 附录 D　C++ 线程库参考: chapters/app-d.md
+      - 附录 D　C++ 线程库参考:
+          - "章首与导读": chapters/app-d/index.md
+          - "D.1 &lt;chrono&gt; 头文件": chapters/app-d/d1-chrono-头文件.md
+          - "D.2 &lt;condition_variable&gt; 头文件": chapters/app-d/d2-condition_variable-头文件.md
+          - "D.3 &lt;atomic&gt; 头文件": chapters/app-d/d3-atomic-头文件.md
+          - "D.4 &lt;future&gt; 头文件": chapters/app-d/d4-future-头文件.md
+          - "D.5 &lt;mutex&gt; 头文件": chapters/app-d/d5-mutex-头文件.md
+          - "D.6 &lt;ratio&gt; 头文件": chapters/app-d/d6-ratio-头文件.md
+          - "D.7 &lt;thread&gt; 头文件": chapters/app-d/d7-thread-头文件.md
   - 附录:
       - 术语表: glossary.md
       - 关于本书: about.md
@@ -127,3 +143,4 @@ extra_css:
 
 extra_javascript:
   - assets/js/book.js
+  - assets/js/chapter-redirect.js
